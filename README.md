@@ -61,6 +61,26 @@ The analysis identified the following patterns:
 - Torque: Machines with failures had an average torque of 50.17 Nm, compared with 39.63 Nm for machines without failures.
 - Rotational speed: Machines with failures had an average rotational speed of 1,496.49 RPM, compared with 1,540.26 RPM for machines without failures.
 
+**Calculations**
+**Machine Failure Rate**
+The failure rate was calculated by dividing the number of machine failures by the total number of observations.
+
+3.39% = (339 / 10,000) × 100
+
+**Average Tool Wear**
+The average tool wear was calculated separately for machines with and without failures.
+
+- No failure: 106.69 minutes.
+- Failure: 143.78 minutes.
+
+**Average Torque**
+The average torque was also compared between both groups.
+
+- No failure: 39.63 Nm.
+- Failure: 50.17 Nm.
+
+NOTE: The R scripts used for these calculations are available in the project files.
+
 **5) Share – Data Visualizations**
 
 The following visualizations present the main findings of the analysis. Each chart helps explain how machine operating conditions are related to machine failures.
@@ -127,3 +147,10 @@ data/ – Dataset and visualizations.
 **Project Limitations**
 
 The AI4I 2020 dataset is synthetic. The analysis is exploratory and does not include a trained or validated predictive model. The findings should not be generalized directly to real manufacturing operations.
+
+
+**Project Files**
+
+[01_data_exploration.R](01_data_exploration.R) – Initial data exploration.
+
+[02_data_cleaning.R](02_data_cleaning.R) – Data cleaning, validation, and analysis.
