@@ -6,13 +6,13 @@ This project analyzes machine operating conditions to identify patterns associat
 
 The analysis uses the AI4I 2020 Predictive Maintenance Dataset and R programming.
 
-## 1) Ask – Business Task
+1) Ask – Business Task
 
 What machine operating conditions are associated with a higher risk of failure, and how can manufacturers use this information to improve maintenance planning?
 
 The main stakeholders are maintenance teams, manufacturing engineers, and production managers.
-
-## 2) Prepare – Data Collection
+ 
+2) Prepare – Data Collection
 
 Dataset: AI4I 2020 Predictive Maintenance Dataset
 
@@ -24,7 +24,7 @@ The dataset contains 10,000 observations and 14 variables related to machine ope
 
 The dataset is synthetic, so its results should not be interpreted as actual factory performance.
 
-## 3) Process – Data Cleaning
+3) Process – Data Cleaning
 
 The data was processed using RStudio.
 
@@ -36,7 +36,7 @@ The following steps were completed:
 - Renamed columns for easier analysis.
 - Created a working copy of the original dataset.
 
-## 4) Analyze – Key Findings
+4) Analyze – Key Findings
 
 The analysis identified the following patterns:
 
@@ -46,11 +46,11 @@ The analysis identified the following patterns:
 - Torque: Machines with failures had an average torque of 50.17 Nm, compared with 39.63 Nm for machines without failures.
 - Rotational speed: Machines with failures had an average rotational speed of 1,496.49 RPM, compared with 1,540.26 RPM for machines without failures.
 
-## 5) Share – Data Visualizations
+5) Share – Data Visualizations
 
 The following visualizations present the main findings of the analysis. Each chart helps explain how machine operating conditions are related to machine failures.
 
-### Machine Failure Rate by Product Type
+5.1 Machine Failure Rate by Product Type
 
 <img width="862" height="512" alt="failure_rate_by_type png" src="https://github.com/user-attachments/assets/837df8a3-5de7-4124-8f49-bf1ce84c8655" />
 
@@ -60,7 +60,7 @@ Key finding: Product Type L had the highest failure rate (3.92%), followed by Ty
 
 Why does it matter? This result suggests that maintenance teams could review the operating conditions and maintenance records of machines producing Type L products to better understand the higher failure rate.
 
-### Average Tool Wear by Machine Failure
+5.2 Average Tool Wear by Machine Failure
 
 <img width="862" height="512" alt="average_tool_wear" src="https://github.com/user-attachments/assets/a0b63db0-a400-4fec-b523-8465bf5c3c2d" />
 
@@ -70,7 +70,7 @@ Key finding: Machines with failures had an average tool wear of 143.78 minutes, 
 
 Why does it matter? Higher tool wear was associated with machine failures in this dataset. Monitoring tool wear could help maintenance teams plan inspections and reduce unexpected downtime.
 
-### Average Torque by Machine Failure
+5.3 Average Torque by Machine Failure
 
 <img width="862" height="512" alt="average_torque" src="https://github.com/user-attachments/assets/9fecbf34-434a-44ba-ab72-204fb86ee9b9" />
 
@@ -81,7 +81,7 @@ Key finding: Machines with failures had an average torque of 50.17 Nm, compared 
 Why does it matter? Monitoring torque levels could help identify unusual operating conditions and support maintenance decisions.
 
 
-## 6) Act – Recommendations
+6) Act – Recommendations
 
 Based on the findings, manufacturers could:
 
