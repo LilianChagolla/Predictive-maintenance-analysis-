@@ -50,9 +50,15 @@ The analysis identified the following patterns:
 
 The following visualizations present the main findings of the analysis. Each chart helps explain how machine operating conditions are related to machine failures.
 
-5.1 Machine Failure Rate by Product Type
+**Figure 1**
 
+*Machine Failure Rate by Product Type*
+
+<p align="center">
 <img width="862" height="512" alt="failure_rate_by_type png" src="https://github.com/user-attachments/assets/837df8a3-5de7-4124-8f49-bf1ce84c8655" />
+</p>
+
+*Note.* Created by the author using the AI4I 2020 Predictive Maintenance Dataset.
 
 This chart compares the percentage of machine failures for each product type (H, L, and M).
 
@@ -60,9 +66,15 @@ Key finding: Product Type L had the highest failure rate (3.92%), followed by Ty
 
 Why does it matter? This result suggests that maintenance teams could review the operating conditions and maintenance records of machines producing Type L products to better understand the higher failure rate.
 
-5.2 Average Tool Wear by Machine Failure
+**Figure 2**
 
+*Average Tool Wear by Machine Failure*
+
+<p align="center">
 <img width="862" height="512" alt="average_tool_wear" src="https://github.com/user-attachments/assets/a0b63db0-a400-4fec-b523-8465bf5c3c2d" />
+</p>
+
+*Note.* Created by the author using the AI4I 2020 Predictive Maintenance Dataset.
 
 This chart compares the average tool wear of machines with and without failures.
 
@@ -70,9 +82,15 @@ Key finding: Machines with failures had an average tool wear of 143.78 minutes, 
 
 Why does it matter? Higher tool wear was associated with machine failures in this dataset. Monitoring tool wear could help maintenance teams plan inspections and reduce unexpected downtime.
 
-5.3 Average Torque by Machine Failure
+**Figure 3**
 
+*Average Torque by Machine Failure*
+
+<p align="center">
 <img width="862" height="512" alt="average_torque" src="https://github.com/user-attachments/assets/9fecbf34-434a-44ba-ab72-204fb86ee9b9" />
+</p>
+
+*Note.* Created by the author using the AI4I 2020 Predictive Maintenance Dataset.
 
 This chart compares the average torque of machines with and without failures.
 
@@ -112,4 +130,3 @@ data/ – Dataset and visualizations.
 Project Limitations
 
 The AI4I 2020 dataset is synthetic. The analysis is exploratory and does not include a trained or validated predictive model. The findings should not be generalized directly to real manufacturing operations.
-
