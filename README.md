@@ -6,13 +6,13 @@ This project analyzes machine operating conditions to identify patterns associat
 
 The analysis uses the AI4I 2020 Predictive Maintenance Dataset and R programming.
 
-**1) Ask – Business Task**
+**1) Ask (Business Task)**
 
 What machine operating conditions are associated with a higher risk of failure, and how can manufacturers use this information to improve maintenance planning?
 
 The main stakeholders are maintenance teams, manufacturing engineers, and production managers.
  
-**2) Prepare – Data Collection**
+**2) Prepare (Data Collection)**
 
 **Dataset:** AI4I 2020 Predictive Maintenance Dataset
 
@@ -32,7 +32,7 @@ The dataset contains 10,000 rows and 14 columns. Each row represents one machine
 
 **Potential Bias and Limitations:** Since the dataset is synthetic, its patterns may not fully represent real manufacturing environments. The analysis should be validated using actual factory data before making operational decisions.
 
-**3) Process – Data Cleaning**
+**3) Process (Data Cleaning)**
 
 The data was processed using RStudio.
 
@@ -51,7 +51,7 @@ Missing values: 0.
 Duplicate records: 0.
 Original dataset: 10,000 rows and 14 columns.
 
-**4) Analyze – Key Findings**
+**4) Analyze (Key Findings)**
 
 The analysis identified the following patterns:
 
@@ -81,7 +81,7 @@ The average torque was also compared between both groups.
 
 NOTE: The R scripts used for these calculations are available in the project files.
 
-**5) Share – Data Visualizations**
+**5) Share (Data Visualizations)**
 
 The following visualizations present the main findings of the analysis. Each chart helps explain how machine operating conditions are related to machine failures.
 
@@ -116,7 +116,7 @@ Key finding: Machines with failures had an average torque of 50.17 Nm, compared 
 Why does it matter? Monitoring torque levels could help identify unusual operating conditions and support maintenance decisions.
 
 
-**6) Act – Recommendations**
+**6) Act (Recommendations)**
 
 Based on the findings, manufacturers could:
 
@@ -149,8 +149,3 @@ data/ – Dataset and visualizations.
 The AI4I 2020 dataset is synthetic. The analysis is exploratory and does not include a trained or validated predictive model. The findings should not be generalized directly to real manufacturing operations.
 
 
-**Project Files**
-
-[01_data_exploration.R](01_data_exploration.R) – Initial data exploration.
-
-[02_data_cleaning.R](02_data_cleaning.R) – Data cleaning, validation, and analysis.
