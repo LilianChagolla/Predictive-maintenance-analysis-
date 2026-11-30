@@ -6,7 +6,7 @@ This project analyzes machine operating conditions to identify patterns associat
 
 The analysis uses the AI4I 2020 Predictive Maintenance Dataset and R programming.
 
-## 1. Ask – Business Task
+## 1) Ask – Business Task
 
 **Business Question:**
 
