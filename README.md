@@ -87,7 +87,7 @@ Based on the findings, manufacturers could:
 
 1. Monitor tool wear more closely and establish maintenance inspection intervals.
 2. Monitor torque levels to identify unusual operating conditions.
-3. Review maintenance records for Type L products to understand why they show
+3. Review maintenance records for Type L products to understand why they show a higher failure rate in this dataset.
 
 These recommendations should be validated with real manufacturing data before implementation.
 
