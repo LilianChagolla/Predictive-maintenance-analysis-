@@ -1,48 +1,100 @@
 # Predictive Maintenance Analysis
 
-Project Overview
+## Project Overview
 
-This project analyzes machine operating conditions to identify patterns associated with machine failures.
+This project analyzes machine operating conditions to identify patterns associated with machine failures. The goal is to understand how data analysis can support maintenance planning in manufacturing environments.
 
 The analysis uses the AI4I 2020 Predictive Maintenance Dataset and R programming.
 
-Business Question
+## 1. Ask – Business Task
+
+**Business Question:**
 
 What machine operating conditions are associated with a higher risk of failure, and how can manufacturers use this information to improve maintenance planning?
 
-Objectives
+The main stakeholders are maintenance teams, manufacturing engineers, and production managers.
 
-- Explore machine operating conditions.
-- Identify patterns associated with machine failures.
-- Analyze temperature, rotational speed, torque, and tool wear.
-- Create data visualizations.
-- Provide data-driven maintenance recommendations.
+## 2. Prepare – Data Collection
+
+**Dataset:** AI4I 2020 Predictive Maintenance Dataset
+
+**Source:** UCI Machine Learning Repository
+
+[Access the dataset](https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset)
+
+The dataset contains 10,000 observations and 14 variables related to machine operating conditions and failures.
+
+The dataset is synthetic, so its results should not be interpreted as actual factory performance.
+
+## 3. Process – Data Cleaning
+
+The data was processed using RStudio.
+
+The following steps were completed:
+
+- Checked for missing values.
+- Checked for duplicated records.
+- Reviewed data types and column names.
+- Renamed columns for easier analysis.
+- Created a working copy of the original dataset.
+
+The dataset contained no missing values or duplicated rows.
+
+## 4. Analyze – Key Findings
+
+The analysis identified the following patterns:
+
+- **Machine failures:** 339 out of 10,000 observations (3.39%) had a machine failure.
+- **Product type:** Type L had the highest failure rate (3.92%).
+- **Tool wear:** Machines with failures had an average tool wear of 143.78 minutes, compared with 106.69 minutes for machines without failures.
+- **Torque:** Machines with failures had an average torque of 50.17 Nm, compared with 39.63 Nm for machines without failures.
+- **Rotational speed:** Machines with failures had an average rotational speed of 1,496.49 RPM, compared with 1,540.26 RPM for machines without failures.
+
+These results show associations, not proof of causation.
+
+## 5. Share – Data Visualizations
+
+### Machine Failure Rate by Product Type
+
+![Machine Failure Rate by Product Type](data/failure_rate_by_type.png)
+
+### Average Tool Wear by Machine Failure
+
+![Average Tool Wear by Machine Failure](data/average_tool_wear.png)
+
+### Average Torque by Machine Failure
+
+![Average Torque by Machine Failure](data/average_torque.png)
+
+## 6. Act – Recommendations
+
+Based on the findings, manufacturers could:
+
+1. Monitor tool wear more closely and establish maintenance inspection intervals.
+2. Monitor torque levels to identify unusual operating conditions.
+3. Review maintenance records for Type L products to understand why they show
+
+These recommendations should be validated with real manufacturing data before implementation.
 
 Tools
 
-- RStudio
-- R programming
-- Tidyverse
-- ggplot2
-- GitHub
+R
 
-Data Source
+RStudio
 
-AI4I 2020 Predictive Maintenance Dataset.
+ggplot2
 
-UCI Machine Learning Repository:
+GitHub
 
-https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset
+Project Files
 
-Project Phases
+01_data_exploration.R – Initial data exploration.
 
-1. Ask – Define the business problem.
-2. Prepare – Collect and evaluate the dataset.
-3. Process – Clean and prepare the data.
-4. Analyze – Identify trends and patterns.
-5. Share – Present findings through visualizations.
-6. Act – Provide recommendations.
+02_data_cleaning.R – Data cleaning, validation, and analysis.
 
-## Project Status
+data/ – Dataset and visualizations.
 
-In progress.
+Project Limitations
+
+The AI4I 2020 dataset is synthetic. The analysis is exploratory and does not include a trained or validated predictive model. The findings should not be generalized directly to real manufacturing operations.
+
