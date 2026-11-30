@@ -44,6 +44,13 @@ The following steps were completed:
 - Renamed columns for easier analysis.
 - Created a working copy of the original dataset.
 
+**Results:**
+The data validation process confirmed the following:
+
+Missing values: 0.
+Duplicate records: 0.
+Original dataset: 10,000 rows and 14 columns.
+
 **4) Analyze – Key Findings**
 
 The analysis identified the following patterns:
