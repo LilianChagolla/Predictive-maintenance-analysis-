@@ -8,25 +8,23 @@ The analysis uses the AI4I 2020 Predictive Maintenance Dataset and R programming
 
 ## 1) Ask – Business Task
 
-**Business Question:**
-
 What machine operating conditions are associated with a higher risk of failure, and how can manufacturers use this information to improve maintenance planning?
 
 The main stakeholders are maintenance teams, manufacturing engineers, and production managers.
 
-## 2. Prepare – Data Collection
+## 2) Prepare – Data Collection
 
-**Dataset:** AI4I 2020 Predictive Maintenance Dataset
+Dataset: AI4I 2020 Predictive Maintenance Dataset
 
-**Source:** UCI Machine Learning Repository
+Source: UCI Machine Learning Repository
 
-[Access the dataset](https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset)
+Link: https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset
 
 The dataset contains 10,000 observations and 14 variables related to machine operating conditions and failures.
 
 The dataset is synthetic, so its results should not be interpreted as actual factory performance.
 
-## 3. Process – Data Cleaning
+## 3) Process – Data Cleaning
 
 The data was processed using RStudio.
 
@@ -38,21 +36,17 @@ The following steps were completed:
 - Renamed columns for easier analysis.
 - Created a working copy of the original dataset.
 
-The dataset contained no missing values or duplicated rows.
-
-## 4. Analyze – Key Findings
+## 4) Analyze – Key Findings
 
 The analysis identified the following patterns:
 
-- **Machine failures:** 339 out of 10,000 observations (3.39%) had a machine failure.
-- **Product type:** Type L had the highest failure rate (3.92%).
-- **Tool wear:** Machines with failures had an average tool wear of 143.78 minutes, compared with 106.69 minutes for machines without failures.
-- **Torque:** Machines with failures had an average torque of 50.17 Nm, compared with 39.63 Nm for machines without failures.
-- **Rotational speed:** Machines with failures had an average rotational speed of 1,496.49 RPM, compared with 1,540.26 RPM for machines without failures.
+- Machine failures: 339 out of 10,000 observations (3.39%) had a machine failure.
+- Product type: Type L had the highest failure rate (3.92%).
+- Tool wear: Machines with failures had an average tool wear of 143.78 minutes, compared with 106.69 minutes for machines without failures.
+- Torque: Machines with failures had an average torque of 50.17 Nm, compared with 39.63 Nm for machines without failures.
+- Rotational speed: Machines with failures had an average rotational speed of 1,496.49 RPM, compared with 1,540.26 RPM for machines without failures.
 
-These results show associations, not proof of causation.
-
-## 5. Share – Data Visualizations
+## 5) Share – Data Visualizations
 
 ### Machine Failure Rate by Product Type
 
@@ -65,8 +59,9 @@ These results show associations, not proof of causation.
 ### Average Torque by Machine Failure
 
 ![Average Torque by Machine Failure](data/average_torque.png)
+<img width="742" height="460" alt="image" src="https://github.com/user-attachments/assets/187acff5-d122-4927-b525-d9732a1c7f60" />
 
-## 6. Act – Recommendations
+## 6) Act – Recommendations
 
 Based on the findings, manufacturers could:
 
@@ -76,7 +71,7 @@ Based on the findings, manufacturers could:
 
 These recommendations should be validated with real manufacturing data before implementation.
 
-Tools
+Tools:
 
 R
 
