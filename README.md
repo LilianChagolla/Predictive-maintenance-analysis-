@@ -1,6 +1,6 @@
 # Predictive Maintenance Analysis
 
-## Project Overview
+# Project Overview
 
 This project analyzes machine operating conditions to identify patterns associated with machine failures. The goal is to understand how data analysis can support maintenance planning in manufacturing environments.
 
