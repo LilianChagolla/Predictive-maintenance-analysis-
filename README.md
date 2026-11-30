@@ -48,18 +48,38 @@ The analysis identified the following patterns:
 
 ## 5) Share – Data Visualizations
 
+The following visualizations present the main findings of the analysis. Each chart helps explain how machine operating conditions are related to machine failures.
+
 ### Machine Failure Rate by Product Type
 
-![Machine Failure Rate by Product Type](data/failure_rate_by_type.png)
+<img width="862" height="512" alt="failure_rate_by_type png" src="https://github.com/user-attachments/assets/837df8a3-5de7-4124-8f49-bf1ce84c8655" />
+
+This chart compares the percentage of machine failures for each product type (H, L, and M).
+
+Key finding: Product Type L had the highest failure rate (3.92%), followed by Type M (2.77%) and Type H (2.09%).
+
+Why does it matter? This result suggests that maintenance teams could review the operating conditions and maintenance records of machines producing Type L products to better understand the higher failure rate.
 
 ### Average Tool Wear by Machine Failure
 
-![Average Tool Wear by Machine Failure](data/average_tool_wear.png)
+<img width="862" height="512" alt="average_tool_wear" src="https://github.com/user-attachments/assets/a0b63db0-a400-4fec-b523-8465bf5c3c2d" />
+
+This chart compares the average tool wear of machines with and without failures.
+
+Key finding: Machines with failures had an average tool wear of 143.78 minutes, compared with 106.69 minutes for machines without failures.
+
+Why does it matter? Higher tool wear was associated with machine failures in this dataset. Monitoring tool wear could help maintenance teams plan inspections and reduce unexpected downtime.
 
 ### Average Torque by Machine Failure
 
-![Average Torque by Machine Failure](data/average_torque.png)
-<img width="742" height="460" alt="image" src="https://github.com/user-attachments/assets/187acff5-d122-4927-b525-d9732a1c7f60" />
+<img width="862" height="512" alt="average_torque" src="https://github.com/user-attachments/assets/9fecbf34-434a-44ba-ab72-204fb86ee9b9" />
+
+This chart compares the average torque of machines with and without failures.
+
+Key finding: Machines with failures had an average torque of 50.17 Nm, compared with 39.63 Nm for machines without failures.
+
+Why does it matter? Monitoring torque levels could help identify unusual operating conditions and support maintenance decisions.
+
 
 ## 6) Act – Recommendations
 
